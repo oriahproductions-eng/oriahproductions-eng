@@ -14,11 +14,25 @@ I review how well an answer serves a reader’s intent and how accurately a capt
 
 ## Production and editorial experience
 
-**Executive producer, video editor and podcast host.** Independently edited long-form episodes and vertical Shorts for a YouTube channel with 560,000+ subscribers. On *Paranormal Road Trip: East Coast*, checked AI-generated subtitles line by line against the audio for invented words, misheard names, incorrect speakers and timing drift. Other work includes *The Mystics Podcast* and *Remembering Your Magic* on SPARK TV. [Production credits](https://www.imdb.com/name/nm1876523/)
+**Founder and Product Creator · BeHypeNow | 2026–present**
 
-**Co-founder and Editor-in-Chief, Chakra Cozy Magazine.** Lead editorial review for a 200+ page quarterly print and digital magazine distributed through Barnes & Noble, Books-A-Million and Publix. Check sources, proofread features, maintain the style guide and give contributors specific revisions they can apply. [Chakra Cozy Magazine](https://chakracozy.com)
+Built a digital storefront for self-paced editorial toolkits. Developed 100 opening hooks, a 30-day content calendar, and a channel self-audit with an analytics scorecard. Integrated Gumroad checkout and automated file delivery, then tested the buyer journey from purchase through receipt and download. [BeHypeNow](https://behypenow.com)
 
-**Founder, BeHypeNow and Oriah’s Nest Productions LLC.** Develop opening-hook frameworks, audience-intent scorecards and a 20-minute channel self-audit for creators. Translate editorial judgments into observable criteria scored from 0 to 2. [BeHypeNow](https://behypenow.com) · [Oriah’s Nest Studio](https://oriahsneststudio.com)
+**Founder and Creative Director · Oriah’s Nest Studio | 2025–present**
+
+Design sensory-conscious interiors and direct visual storytelling for brand and media projects. Translate creative briefs into text and image prompts, review outputs against material, lighting and tone requirements, and document revisions. [Oriah’s Nest Studio](https://oriahsneststudio.com)
+
+**Co-Founder and Editor-in-Chief · Chakra Cozy Magazine | 2023–present**
+
+Lead editorial review for a 200+ page quarterly print and digital magazine distributed through Barnes & Noble, Books-A-Million and Publix. Check sources, proofread features, maintain the style guide and give contributors specific revisions they can apply. [Chakra Cozy Magazine](https://chakracozy.com)
+
+**Podcaster, Co-Host and Video Editor · Oriah’s Nest Productions LLC | 2020–present**
+
+Co-host *The Mystics Podcast*. Independently edited long-form episodes and vertical Shorts for a YouTube channel with 560,000+ subscribers. Review spoken cadence, audio clarity and caption timing across full episodes and mobile cuts.
+
+**Executive Producer, Writer and On-Camera Host · Oriah’s Nest Productions LLC | 2020–present**
+
+Produce and edit episodic video, including *Paranormal Road Trip: East Coast* and *Remembering Your Magic* on SPARK TV. On *Paranormal Road Trip*, checked AI-generated subtitles line by line against the recording for invented words, misheard names, speaker attribution and timing drift. [Production credits](https://www.imdb.com/name/nm1876523/)
 
 **Corporate training, quality operations and sales, Toyota International.** Seven years total, including two in sales. Worked with standardized communication procedures, spreadsheet-based performance tracking and structured feedback.
 

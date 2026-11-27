@@ -4,6 +4,8 @@
 
 I bring an editor’s ear and a producer’s eye to AI evaluation. I look for the unsupported claim in a polished paragraph, the missed constraint in an otherwise helpful answer, and the sentence a host will stumble over when reading aloud.
 
+**Available for remote search, linguistic and multimedia QC roles.** [Read my résumé](https://github.com/oriahproductions-eng/oriahproductions-eng/blob/main/RESUME.md)
+
 #### 🧠 Core Focus Areas
 - **LLM evaluation and RLHF practice:** Grade accuracy, reasoning, tone, and instruction-following using explicit criteria and written rationales.
 - **Reasoning rubrics:** Design observable criteria and test how two candidate responses score against the same brief.
